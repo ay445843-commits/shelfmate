@@ -1,0 +1,22 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+# Firebase config (generate locally with `flutterfire configure`)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+# Signing keys
+*.jks
+*.keystore
+key.properties
+.env
+
+# Local Firebase CLI logs
+firebase-debug.log
+*.log
+
