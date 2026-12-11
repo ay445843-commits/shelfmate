@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186663907937",
+    "project_id": "shelfmate-fc58f",
+    "storage_bucket": "shelfmate-fc58f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186663907937:android:9a187f7feed6dd2654f020",
+        "android_client_info": {
+          "package_name": "com.example.shelfmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDEnyaBpPAPOkOVihfPT0LCwU1ezhM29E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
